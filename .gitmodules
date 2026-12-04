@@ -1,0 +1,9 @@
+[submodule "kitchen-service"]
+	path = kitchen-service
+	url = https://github.com/ARJ99/Food-delivery_kitchen-service.git
+[submodule "order-service"]
+	path = order-service
+	url = https://github.com/ARJ99/Food-delivery_orders-service.git
+[submodule "rider-service"]
+	path = rider-service
+	url = https://github.com/ARJ99/Food-delivery_rider-service.git
