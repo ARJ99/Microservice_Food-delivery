@@ -1,6 +1,6 @@
 # Food Delivery — Microservices Project
 
-A food delivery platform built as a set of independent **NestJS microservices** that communicate asynchronously through **RabbitMQ** and persist data in **PostgreSQL (Neon)** using **Drizzle ORM**.
+This is simple practice to review how to use RabbitMQ with NestJS. A food delivery platform built as a set of independent **NestJS microservices** that communicate asynchronously through **RabbitMQ** and persist data in **PostgreSQL (Neon)** using **Drizzle ORM**.
 
 ## Architecture Overview
 
